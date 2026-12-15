@@ -68,7 +68,7 @@ Delete that folder to start fresh.
 
 EHM Reader is a free fan-made tool. It is not affiliated with or endorsed by Sports Interactive,
 SEGA or the makers of Eastside Hockey Manager. It is provided as is, without warranty: use it at your
-own risk. You may use and share the downloaded program freely; the source code is not published.
+own risk. You may use and share the downloaded program freely; the source code will be published later.
 
 Third-party components and their licences: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)
 (also shown in Help → About).
