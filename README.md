@@ -74,6 +74,12 @@ Open an [issue](../../issues) with what you did, what you expected and, if you c
 Settings, column layouts, the shortlist and the edit log are stored in `%APPDATA%\EhmReader`.
 Delete that folder to start fresh.
 
+## Thanks
+
+- **Garfild**, for EHMAssistant, the tool that inspired this one.
+- **xECK29x**, for sharing code and notes.
+- **archibalduk**, for the EHM Editor, which helped me more than once during development.
+
 ## Legal
 
 EHM Reader is a free fan-made tool. It is not affiliated with or endorsed by Sports Interactive,
