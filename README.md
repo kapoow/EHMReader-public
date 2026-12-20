@@ -1,8 +1,9 @@
 # EHM Reader
 
 A companion app for **Eastside Hockey Manager 1.5 beta**. It runs beside the game and shows the
-players, staff, clubs and competitions of the save you have loaded: filter and compare players,
-keep a shortlist, see your club's practice and training at a glance, and export any list to Excel.
+players, staff, clubs and competitions of the save you have loaded: filter and compare players and
+staff, keep a shortlist, see your roster, practice and your bench boss's tactics at a glance, and
+export any list to Excel.
 
 ![Players tab](screenshots/players.png)
 
@@ -33,10 +34,16 @@ save in the game, choose **Load Game** again.
   contracts and draft history.
 - **Shortlist**: players you pick, saved between sessions. It can open and save the game's own
   shortlist files, so you can load it on the game's Scouting → Shortlist screen.
-- **Player comparison**: two players side by side with the differences highlighted.
-- **Staff, Clubs, Nations and Competitions**: lists, filters and details windows.
+- **Player and staff comparison**: two players, or two staff members, side by side with the
+  differences highlighted.
+- **Staff, Clubs, Nations and Competitions**: lists, filters and details windows. A coach's details
+  show what he would do as bench boss with your squad.
+- **My club → Roster**: your contracted players, with one-click buttons for each position and for
+  players on your farm team or on loan.
 - **My club → Practice**: your coaches, your practice schedules, and how each player's training is
   going this week.
+- **My club → Tactics**: who runs the bench when the head coach coaches your games, what he sets
+  every game, and the tactic he picks against each opponent and in your next game.
 - **Export to CSV** (Ctrl+E) for any list, and **Columns…** to choose and order columns on every tab.
 - Club crests, nation flags and player portraits from your game folders and Workshop subscriptions.
 
@@ -51,6 +58,9 @@ Edit mode lets you click a player's attribute, personality value, role, position
 potential ability in his details window and type a new value. The change goes straight into the
 running game and stays in your save when you save in EHM. **Keep a backup of your save before
 editing.** Every edit is logged and the last one can be undone (Edit → Undo).
+
+Editing more than players, such as the salary cap and other league rules, is planned for a later
+version.
 
 ## Game version
 
