@@ -40,6 +40,8 @@ save in the game, choose **Load Game** again.
   show what he would do as bench boss with your squad.
 - **My club → Roster**: your contracted players, with one-click buttons for each position and for
   players on your farm team or on loan.
+- **My club → Staff**: your club's staff as on the game's Personnel screen, with salaries, contract ends and how
+  many coach, scout and physio places are filled.
 - **My club → Practice**: your coaches, your practice schedules, and how each player's training is
   going this week.
 - **My club → Tactics**: who runs the bench when the head coach coaches your games, what he sets
